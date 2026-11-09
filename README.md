@@ -1,4 +1,24 @@
-# Senior AI/ML Engineer | Production RAG, NLP & Recommendation Systems
+<a href="https://signals.swapx.store/demo"><img src="assets/ai-crm-demo.svg" alt="AI CRM live demo: see which leads to call, and exactly why. Open the demo." width="100%"></a>
+
+# [Try the AI CRM demo →](https://signals.swapx.store/demo)
+
+It collects public LinkedIn posts and the people who engage with them, enriches each contact, and scores them against what you sell. Every lead comes with a written reason, and your team reviews the hot ones.
+
+Guided demo with sample data, no sign-up. Want one built for your team or clients? [Book a call](https://signals.swapx.store/demo/contact).
+
+## Projects
+
+**[AI CRM](https://signals.swapx.store/demo)**: a lead engine that turns public post signals into scored leads with a written reason on each.
+Built for B2B sales and RevOps teams who don't trust the data in their CRM, and for agencies running lead generation across several clients. Your HubSpot or Salesforce can stay the home: connecting to it is built for you in the first phase.
+
+[knowledge_graph_rag](https://github.com/Signaturi4/knowledge_graph_rag): deterministic DAG memory layer and Graph RAG.
+
+[OEI_Chatbot_RAG](https://github.com/Signaturi4/OEI_Chatbot_RAG): chatbot with agentic RAG, built on LangChain.
+
+<details>
+<summary>Background and experience</summary>
+
+### Senior AI/ML Engineer | Production RAG, NLP & Recommendation Systems
 
 > **You don't just need a shiny AI prototype; you need a reliable, production-ready system that doesn't break under load or leak sensitive data.**
 
@@ -11,7 +31,7 @@ I am a **Data Scientist and Senior ML Engineer with 5+ years of hands-on experie
 
 ---
 
-## 🏗️ What I Build (Enterprise Use-Cases)
+#### 🏗️ What I Build (Enterprise Use-Cases)
 
 * **🛒 AI Shopping Assistants (BILLA)**  
   Engineered a multi-agent RAG system using kNN vector search to map unstructured voice inputs and recipes directly to product inventory. **Reduced user checkout time from 10 minutes to 50 seconds** under strict GDPR data privacy guardrails.
@@ -27,7 +47,7 @@ I am a **Data Scientist and Senior ML Engineer with 5+ years of hands-on experie
 
 ---
 
-## 💡 Why Hire Me?
+#### 💡 Why Hire Me?
 
 * **Beyond "Wrapper" Tech**: I do not just connect basic API blocks. I architect custom dense retrieval pipelines, manage cross-encoder reranking, and implement strict guardrails for hallucination mitigation.
 * **Enterprise Reliability & Security**: Deep expertise in PII handling, data anonymization, and deploying models into highly regulated environments (GDPR/HIPAA compliance).
@@ -35,7 +55,7 @@ I am a **Data Scientist and Senior ML Engineer with 5+ years of hands-on experie
 
 ---
 
-## 🛠️ Core Tech Stack & Expertise
+#### 🛠️ Core Tech Stack & Expertise
 
 ```
 Languages & Core:     Python, TypeScript, SQL, C++, Go
@@ -46,21 +66,11 @@ Cloud & MLOps:        AWS (Lambda, DynamoDB, S3), GCP, Kubernetes, Docker, DVC, 
 Data Engineering:     ETL Pipelines, Apache Spark, Postgres, SQLite
 ```
 
----
-
-## 🌟 Featured Open-Source Projects
-
-* **[knowledge_graph_rag](https://github.com/Signaturi4/knowledge_graph_rag)**  
-  *Deterministic DAG Memory Layer & Graph RAG*: Eliminates vector-store hallucinations using temporal belief revision, PLANFENCE state-freshness algorithms, local Apple Silicon MLX LoRA fine-tuning, and automated DVC pipelines.
-
-* **[OEI_Chatbot_RAG](https://github.com/Signaturi4/OEI_Chatbot_RAG)**  
-  *Enterprise Chatbot with Agentic RAG*: Built using LangChain with tool execution, document reranking, and conversational state persistence.
-
----
-
-## 🤝 Let's Connect
+#### 🤝 Let's Connect
 
 If you are looking for an AI system built with the right architecture — scalable, secure, and revenue-focused:
 
 👉 **[Hire Me on Upwork & Read Verified Reviews](https://www.upwork.com/freelancers/~01ec5750a21485ed18)**  
 *Send me an invite and let's discuss your system requirements.*
+
+</details>
