@@ -18,13 +18,13 @@ Built for B2B sales and RevOps teams who don't trust the data in their CRM, and 
 <details>
 <summary>Background and experience</summary>
 
-### Senior AI/ML Engineer | Production RAG, NLP & Recommendation Systems
+### AI GTM Engineer | CRM Lead Scoring, Enrichment, LLM Agents
 
-> **You don't just need a shiny AI prototype; you need a reliable, production-ready system that doesn't break under load or leak sensitive data.**
+> **Your CRM already holds the contacts. What it can't tell you is who to call first, or why.**
 
-Many businesses struggle to move Large Language Models and ML features out of notebooks and into real-world applications.
+Most teams don't need another tool. They need the records they already have to be clean, enriched and scored, with a reason a rep can read, inside the CRM they already use.
 
-I am a **Data Scientist and Senior ML Engineer with 5+ years of hands-on experience**, helping scaling businesses and enterprises replace manual bottlenecks with reliable, secure AI architectures — taking projects from **zero data to live inference and self-healing pipelines**.
+I am a **Senior AI/ML Engineer with 5+ years of hands-on experience**. I build the part of a CRM that acts: collection, cleanup, enrichment, scoring and routing, from the first record to a live system with tests, cost limits and a person in control.
 
 [![Upwork Profile](https://img.shields.io/badge/Upwork-Top%20Rated%20%26%20Client%20Reviews-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ec5750a21485ed18)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Signaturi4)
@@ -32,6 +32,9 @@ I am a **Data Scientist and Senior ML Engineer with 5+ years of hands-on experie
 ---
 
 #### 🏗️ What I Build (Enterprise Use-Cases)
+
+* **🎯 AI Lead-Scoring CRM (B2B compliance software company)**  
+  Turns every sponsored LinkedIn post into scored B2B leads, with a written reason for every decision. **Live 9 days after the scope was signed, 9,290 leads scored.** After a hand review of 239 leads, the share of top-scored leads that are real prospects rose from 0.60 to 0.74.
 
 * **🛒 AI Shopping Assistants (BILLA)**  
   Engineered a multi-agent RAG system using kNN vector search to map unstructured voice inputs and recipes directly to product inventory. **Reduced user checkout time from 10 minutes to 50 seconds** under strict GDPR data privacy guardrails.
@@ -68,7 +71,7 @@ Data Engineering:     ETL Pipelines, Apache Spark, Postgres, SQLite
 
 #### 🤝 Let's Connect
 
-If you are looking for an AI system built with the right architecture — scalable, secure, and revenue-focused:
+If your CRM can't say who to call first, send a sample of your records or one list and I'll show you what a scored, explained lead looks like on your own data:
 
 👉 **[Hire Me on Upwork & Read Verified Reviews](https://www.upwork.com/freelancers/~01ec5750a21485ed18)**  
 *Send me an invite and let's discuss your system requirements.*
