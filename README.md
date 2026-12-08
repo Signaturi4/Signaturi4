@@ -1,14 +1,14 @@
-<a href="https://signals.swapx.store/demo"><img src="assets/ai-crm-demo.svg" alt="AI CRM live demo: see which leads to call, and exactly why. Open the demo." width="100%"></a>
+<a href="https://stage-crm.aira.nexus/demo"><img src="assets/ai-crm-demo.svg" alt="AI CRM live demo: see which leads to call, and exactly why. Open the demo." width="100%"></a>
 
-# [Try the AI CRM demo →](https://signals.swapx.store/demo)
+# [Try the AI CRM demo →](https://stage-crm.aira.nexus/demo)
 
 It collects public LinkedIn posts and the people who engage with them, enriches each contact, and scores them against what you sell. Every lead comes with a written reason, and your team reviews the hot ones.
 
-Guided demo with sample data, no sign-up. Want one built for your team or clients? [Book a call](https://signals.swapx.store/demo/contact).
+Guided demo with sample data, no sign-up. Want one built for your team or clients? [Book a call](https://stage-crm.aira.nexus/demo/contact).
 
 ## Projects
 
-**[AI CRM](https://signals.swapx.store/demo)**: a lead engine that turns public post signals into scored leads with a written reason on each.
+**[AI CRM](https://stage-crm.aira.nexus/demo)**: a lead engine that turns public post signals into scored leads with a written reason on each.
 Built for B2B sales and RevOps teams who don't trust the data in their CRM, and for agencies running lead generation across several clients. Your HubSpot or Salesforce can stay the home: connecting to it is built for you in the first phase.
 
 [knowledge_graph_rag](https://github.com/Signaturi4/knowledge_graph_rag): deterministic DAG memory layer and Graph RAG.
